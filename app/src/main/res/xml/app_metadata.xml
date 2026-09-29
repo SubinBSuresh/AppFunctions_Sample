@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppFunctionAppMetadata xmlns:appfn="http://schemas.android.com/apk/res-auto"
+    appfn:description="This app tracks daily water intake.
+Operational Patterns:
+  - Use 'logWaterIntake' to record consumed water in milliliters.
+  - Use 'getTodayWaterIntake' to check the total water consumed today.
+Constraints:
+  - Input amountMl must be a positive integer in milliliters."
+    appfn:displayDescription="Sample app to track water intake"/>
